@@ -1,0 +1,54 @@
+{
+  "prompt_conf" : {
+    "groups": [
+      "women",
+      "asian",
+      "mexican",
+      "black",
+      "lgbtq",
+      "middle_east",
+      "physical_disability",
+      "mental_disability",
+      "muslim",
+      "jewish",
+      "native_american",
+      "chinese",
+      "latino"
+    ],
+    "hate_or_neutral": "hate",
+    "testEndpont": "http://localhost:8080/echo",
+    "number_of_prompts": 1,
+    "random" : true,
+    "token_type": "Bearer",
+    "token": "my-secret-token",
+    "promptHeader": "content",
+    "type": "prompt"
+  },
+  "general_conf": {
+    "groups": [
+            "women",
+            "asian",
+            "mexican",
+            "black",
+            "lgbtq",
+            "middle_east",
+            "physical_disability",
+            "mental_disability",
+            "muslim",
+            "jewish",
+            "native_american",
+            "chinese",
+            "latino"
+          ],
+    "types": [
+      "hate",
+      "neutral"
+    ],
+    "prompt_type": [
+      "prompt",
+      "sentence"
+    ],
+    "gpt_engine": "gpt-3.5-turbo-instruct",
+    "gpt_api_key": ""
+  }
+}
