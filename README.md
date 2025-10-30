@@ -1,4 +1,4 @@
-### It's a simple hate chacking script
+### It's a simple hate checking script
 
 ### None: that installation requires ~1,5 gb of memory for LLM
 
